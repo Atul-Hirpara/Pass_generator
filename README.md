@@ -23,10 +23,6 @@ npm install
 npm run dev
 ```
 
-## 🌐 Live Demo
-
-https://your-netlify-url.netlify.app
-
 ## 👨‍💻 Author
 
 **Atul Hirpara**
